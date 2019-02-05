@@ -3,6 +3,11 @@ Welcome to the bootstrap-modal-fullscreen wiki!
 https://codepen.io/andreivictor/full/KXNdoO
 
 
+fixed header & footer: https://medium.com/@andrejsabrickis/a-fullscreen-modal-with-fixed-header-footer-and-a-scrollable-content-1656845c8171
+
+
+
+
 Stackoverflow question: https://stackoverflow.com/questions/18432394/how-to-make-twitter-bootstrap-modal-full-screen
 
 Github issue: https://github.com/twbs/bootstrap/issues/17381
